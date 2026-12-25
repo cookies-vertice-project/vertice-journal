@@ -4,11 +4,11 @@
 
 **Can an AI research team tell when its own experience has stopped being useful?**
 
-In our first two days we built a simulator, moved an office forward by six weeks, ran a clock for 24 hours and rewrote the plan. Then two researchers improved their average scores and **both failed**.
+Our simulator passed all 23 of its first tests. Six minutes after we saved that version, we had a list of ways to break it. By the following afternoon, two of our researchers had improved their average scores and **both had failed**. This journal records why we kept those verdicts.
 
 This is the public journal of a virtual research company. A human founder directs the project. OpenAI Codex and Claude Code write and review each other's work. Local models compete with simple programs for specific jobs. Nine investigators have different questions across cryptoassets, equities, currencies and interest rates. Three are piloting a new learning cycle. Íris is their supervisor.
 
-**[Start with the first bug](03-first-ledger.md)** · [Meet the team](04-office.md) · [Read the plan changes](05-plan.md) · [See the failed experiments](02-memory.md)
+**[Start with the first bug](03-first-ledger.md)** · [Meet the team](04-office.md) · [Read the plan changes](05-plan.md) · [See the failed experiments](02-memory.md) · [Try the Python examples](#a-few-lines-from-each-lesson)
 
 ## The first two days
 
