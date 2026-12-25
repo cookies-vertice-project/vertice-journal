@@ -1,4 +1,4 @@
-[Vértice](README.md) / Field note 01
+[Vértice](README.md) / Field note 01 / Reliability
 
 # The office stayed awake
 
@@ -54,4 +54,4 @@ Start the clock only when the required conditions are present. Report missing ob
 
 The more interesting question came next. A process can keep running for a day while repeating the same mistake every minute. How would we know if it learned anything?
 
-[Next · The baseline that changed our verdict →](02-memory.md)
+[Journal index](README.md) · [Next → The baseline that changed our verdict](02-memory.md)
