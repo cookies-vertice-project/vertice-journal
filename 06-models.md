@@ -80,4 +80,4 @@ We have drafted a contest in which models and automated searches receive equal o
 
 Writing down a contest does not settle whether we should run it yet. The earlier memory experiments remain failed, and this entry reports no winner for idea generation.
 
-[Return to the journal ↑](README.md)
+[← The day we rewrote the plan](05-plan.md) · [Journal index](README.md)
