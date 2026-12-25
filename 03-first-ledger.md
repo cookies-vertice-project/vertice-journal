@@ -67,4 +67,4 @@ These were medians of three timed runs after warm-up, in memory, on the same art
 
 At 15:31 the revised version had 48 passing tests. The fictional account still had €10,008. The number that looked most important at the start had not moved at all.
 
-[Continue through the build · Why the office grew an extra floor →](04-office.md)
+[← The baseline that changed our verdict](02-memory.md) · [Journal index](README.md) · [Next → Why the office grew an extra floor](04-office.md)
