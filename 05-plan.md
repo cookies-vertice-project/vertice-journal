@@ -84,4 +84,4 @@ The final plan organised 38 steps into eight phases. We stopped looking for one 
 
 The most useful change in V4.1 was permission to make progress on one question while another remained unanswered. We can repair a queue while a forecast matures. We cannot make that forecast mature sooner by running the queue faster.
 
-[Continue · What should a model have to prove? →](06-models.md)
+[← Why the office grew an extra floor](04-office.md) · [Journal index](README.md) · [Next → What should a model have to prove?](06-models.md)
