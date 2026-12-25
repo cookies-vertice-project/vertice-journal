@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">Vértice — Research journal</title>
+<desc id="desc">An original isometric illustration of a research office with three desks, glowing monitors and a plant.</desc>
+<defs>
+<linearGradient id="sky"><stop stop-color="#081622"/><stop offset="1" stop-color="#123447"/></linearGradient>
+<linearGradient id="floor" x2="0.7" y2="1"><stop stop-color="#497688"/><stop offset="1" stop-color="#244255"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#277885"/><stop offset="1" stop-color="#164059"/></linearGradient>
+<g id="desk">
+<path d="M-46 6v26l6 3V9m80-5v28l5-3V0" fill="#7398a5"/>
+<path d="M-50 2l53-26 48 24v6L-2 32l-48-24" fill="#7499a8"/>
+<path d="M-50 2l53-26 48 24L-2 26Z" fill="#d5e6df"/>
+<path d="M-10 2l14-7 11 5L1 7z" fill="#345061"/>
+<path d="M3 0v-15" stroke="#1d384b" stroke-width="4"/>
+<path d="M-16-36l37-18 3 2v29L-13-5l-3-2z" fill="#102535"/>
+<path d="M-12-34l33-16v24l-33 16z" fill="#146678"/>
+<path d="M-10-19l7-9 5 1 4-7 6 1 7-11" stroke="#80ffdd" fill="none" stroke-width="2"/>
+<path d="M-28 9l23-11 10 5-23 11z" fill="#628594"/>
+<path d="M24 1v-10h8V1z" fill="#ffb372"/><ellipse cx="28" cy="-9" rx="4" ry="2" fill="#ffe5c7"/>
+<ellipse cx="-29" cy="50" rx="21" ry="7" fill="#0c2534" opacity=".55"/>
+<path d="M-29 28v21m-15 4 15-6 14 6" fill="none" stroke="#5d8898" stroke-width="4"/>
+<path d="M-47 21q0-24 13-27l14-2q12 1 15 13l-6 11-2 14-30 3z" fill="#41cbb5"/>
+<circle cx="-24" cy="-15" r="12" fill="#eead76"/>
+<path d="M-36-14q-4-16 13-16 11 0 12 11l-8 1-3 10-10 3z" fill="#142839"/>
+<path d="M-49 14q0-6 7-6l23 10v19l-26-8z" fill="#132f43" stroke="#6291a0" stroke-width="2"/></g>
+</defs>
+<rect width="1200" height="400" rx="24" fill="url(#sky)"/>
+<path d="M-400 0l800 400M400 0l-800 400 M-352 0l800 400M448 0l-800 400 M-304 0l800 400M496 0l-800 400 M-256 0l800 400M544 0l-800 400 M-208 0l800 400M592 0l-800 400 M-160 0l800 400M640 0l-800 400 M-112 0l800 400M688 0l-800 400 M-64 0l800 400M736 0l-800 400 M-16 0l800 400M784 0l-800 400 M32 0l800 400M832 0l-800 400 M80 0l800 400M880 0l-800 400 M128 0l800 400M928 0l-800 400 M176 0l800 400M976 0l-800 400 M224 0l800 400M1024 0l-800 400 M272 0l800 400M1072 0l-800 400 M320 0l800 400M1120 0l-800 400 M368 0l800 400M1168 0l-800 400 M416 0l800 400M1216 0l-800 400 M464 0l800 400M1264 0l-800 400 M512 0l800 400M1312 0l-800 400 M560 0l800 400M1360 0l-800 400 M608 0l800 400M1408 0l-800 400 M656 0l800 400M1456 0l-800 400 M704 0l800 400M1504 0l-800 400 M752 0l800 400M1552 0l-800 400" stroke="#4795a1" opacity=".12" fill="none"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<path d="M65 70l16-16 16 16-16 16zM74 70l7 7 15-15" fill="none" stroke="#65edcb" stroke-width="3"/>
+<text x="114" y="77" font-size="18" fill="#7eeed3" letter-spacing="4">RESEARCH JOURNAL</text>
+<text x="61" y="217" font-size="110" font-weight="700" fill="#f3f6f7" letter-spacing="-5">Vértice</text>
+<text x="68" y="275" font-size="27" fill="#c6dce4">Inside a virtual company of AI agents</text>
+<path d="M70 329h42" stroke="#ffb372" stroke-width="3"/>
+<text x="132" y="335" font-size="16" letter-spacing="3" fill="#bbd4df">FIELD NOTES   /   VOL. 01</text>
+</g>
+<g transform="translate(888 206)">
+<path d="M-253 26L0-100 253 26 0 153z" fill="#06151f" opacity=".65"/>
+<path d="M-253 4L0-122 253 4v20L0 151-253 24z" fill="#182e40" stroke="#417387" stroke-width="2"/>
+<path d="M-253 4L0-122 253 4 0 131z" fill="url(#floor)" stroke="#82b3bf" stroke-width="2"/>
+<path d="M-253 15L0 142 253 15" fill="none" stroke="#52dbc2" stroke-width="3"/>
+<path d="M-224-10v-70l192-96v70z" fill="url(#glass)" stroke="#65b4bb" stroke-width="2"/>
+<g transform="translate(-224 -10)" stroke="#82bbbb" opacity=".7"><path d="M0 0v-70" /><path d="M32 -16v-70" /><path d="M64 -32v-70" /><path d="M96 -48v-70" /><path d="M128 -64v-70" /><path d="M160 -80v-70" /></g>
+<path d="M-32-106v-70l204 102v70z" fill="#203f54" stroke="#537d8d" stroke-width="2"/>
+<path d="M-10-110v-45l84 42v45z" fill="#122d43" stroke="#628da5" stroke-width="2"/>
+<path d="M0-121l12-5 12 13 12-4 12 17 18-3" stroke="#f6bb81" fill="none" stroke-width="3"/>
+<use href="#desk" x="-112" y="-17"/>
+<use href="#desk" x="30" y="-27"/>
+<use href="#desk" x="1" y="49"/>
+<g transform="translate(154 9)"><path d="M-15-8h30l-4 24q-11 9-22 0z" fill="#efa97d"/><ellipse cy="-8" rx="15" ry="7" fill="#876459"/><path d="M0-7q-37-4-31-40Q-5-41 0-7M0-7q-16-46 6-67Q22-53 0-7" fill="#37bb9e"/><path d="M0-7q1-35 33-42Q34-18 0-7" fill="#6ee9ba"/></g>
+</g>
+</svg>
