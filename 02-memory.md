@@ -1,4 +1,4 @@
-[Vértice](README.md) / [Previous entry](01-uptime.md) / Field note 02
+[Vértice](README.md) / Field note 02 / Learning
 
 # The baseline that changed our verdict
 
@@ -64,4 +64,4 @@ What happens when a familiar pattern returns before there is time to learn it ag
 
 These experiments measured prediction errors in artificial environments. No trades or investment returns were involved. Neither candidate was promoted.
 
-[Go back to the beginning · Twenty-three green tests and a broken queue →](03-first-ledger.md) · [Journal index](README.md)
+[← The office stayed awake](01-uptime.md) · [Journal index](README.md) · [Next → Twenty-three green tests and a broken queue](03-first-ledger.md)
