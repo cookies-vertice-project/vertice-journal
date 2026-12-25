@@ -81,4 +81,4 @@ assert display(19, 20, None, None) == "Available"
 
 The time units and threshold are invented for this example. In the office we still have work to do to distinguish live observations, saved snapshots and illustrative motion consistently.
 
-[Continue · The day we rewrote the plan →](05-plan.md)
+[← Twenty-three green tests and a broken queue](03-first-ledger.md) · [Journal index](README.md) · [Next → The day we rewrote the plan](05-plan.md)
